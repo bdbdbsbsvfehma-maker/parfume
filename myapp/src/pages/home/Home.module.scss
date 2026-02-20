@@ -1,0 +1,120 @@
+#home {
+  .text {
+    color: black;
+    padding-top: 70px;
+    display: flex;
+    gap: 50px;
+  }
+  .home_img {
+    padding: 40px;
+    margin-top: 40px;
+    background-color: white;
+    padding-top: 60px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+  }
+  .img3 {
+    h3 {
+      margin-left: 90px;
+      color: black;
+    }
+  }
+  .img4 {
+    h3 {
+      margin-left: 90px;
+      color: black;
+    }
+  }
+  .img2 {
+    h3 {
+      color: black;
+    }
+  }
+  background-color: white;
+}
+.product {
+  line-height: 1.5;
+  text-align: center;
+  font-size: 40px;
+  color: black;
+  display: flex;
+  gap: 90px;
+  // justify-content: space-around;
+  .btn {
+    button {
+      width: 70px;
+    }
+  }
+  h5 {
+    font-size: 25px;
+  }
+  img {
+    width: 300px;
+    border-radius: 15px;
+  }
+}
+
+.sliderWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.viewport {
+  overflow: hidden;
+  width: 100%;
+  margin-top: 70px;
+  margin-bottom: 70px;
+  color: black;
+  h4 {
+    font-size: 30px;
+  }
+  h5 {
+    font-size: 20px;
+  }
+  img {
+    width: 400px;
+    border-radius: 10px;
+  }
+}
+
+.track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.slide {
+  min-width: 33.3333%;
+  padding: 10px;
+  text-align: center;
+}
+
+.prev,
+.next {
+  background: black;
+  color: white;
+  border: none;
+  font-size: 22px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.prev:disabled,
+.next:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(31, 29, 29);
+  justify-content: space-between;
+  h1 {
+    color: white;
+    font-size: 70px;
+  }
+  padding-bottom: 40px;
+}
